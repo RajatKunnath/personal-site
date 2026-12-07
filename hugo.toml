@@ -6,7 +6,7 @@ enableRobotsTXT = true
 
 [params]
   author = "Rajat K R"
-  tagline = "A safe haven for all my shenaniganisms."
+  tagline = "A safe haven for all my shenanigans."
   # Short bio shown in the footer
   footerNote = "Built with Hugo. No trackers, no cookies."
   showComments = true
